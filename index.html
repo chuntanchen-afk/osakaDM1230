@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-scale="2">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>關西家族旅行</title>
+
+<meta name="theme-color" content="#0B5174">
+<meta name="description" content="關西家族旅行：航班、住宿與實用資訊">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="關西旅行">
+<meta name="mobile-web-app-capable" content="yes">
+
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<div id="app">
+
+  <header id="topbar">
+    <div class="brand" id="brand">關西家族旅行</div>
+    <div class="scale-group" role="group" aria-label="字體大小">
+      <button type="button" class="scale-btn" aria-pressed="false" aria-label="標準字">小</button>
+      <button type="button" class="scale-btn" aria-pressed="true" aria-label="大字">中</button>
+      <button type="button" class="scale-btn" aria-pressed="false" aria-label="特大字">大</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="screen on" id="s-today" aria-label="今天"></section>
+    <section class="screen" id="s-flights" aria-label="航班"></section>
+    <section class="screen" id="s-hotels" aria-label="住宿"></section>
+    <section class="screen" id="s-tools" aria-label="實用"></section>
+  </main>
+
+  <nav id="nav" aria-label="主要功能"></nav>
+
+</div>
+
+<div id="sheet" hidden></div>
+
+<script src="./js/data.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>
